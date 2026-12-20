@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Compra la teva entrada per a l'Auto Show Barcelona 2027.">
+    <title>Entrades - Auto Show Barcelona 2027</title>
+</head>
+<body style="background-color:#f2f2f2; color:#222222; font-family:Arial, sans-serif; margin:0;">
+    <header style="background-color:#1f3a5f; color:white; padding:15px;">
+        <h1 style="margin:0;">Auto Show Barcelona 2027</h1>
+        <nav>
+            <ul style="list-style:none; padding:0; margin:10px 0 0 0;">
+                <li style="display:inline; margin-right:15px;"><a href="index.html" style="color:white;">Inici</a></li>
+                <li style="display:inline; margin-right:15px;"><a href="agenda.html" style="color:white;">Agenda</a></li>
+                <li style="display:inline; margin-right:15px;"><a href="entrades.html" style="color:white;">Entrades</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main style="padding:15px;">
+        <section>
+            <h2>Compra la teva entrada</h2>
+            <form action="IA.php" method="post">
+                <p>
+                    <label for="nom">Nom complet:</label>
+                    <input type="text" name="nom" id="nom" required>
+                </p>
+                <p>
+                    <label for="correu">Correu electrònic:</label>
+                    <input type="email" name="correu" id="correu" required>
+                </p>
+                <p>
+                    <label for="tipus">Tipus d'entrada:</label>
+                    <select name="tipus" id="tipus">
+                        <option value="general">General</option>
+                        <option value="estudiant">Estudiant</option>
+                        <option value="vip">VIP</option>
+                    </select>
+                </p>
+                <p>Dia d'assistència:</p>
+                <p>
+                    <input type="radio" name="dia" id="divendres" value="divendres" required>
+                    <label for="divendres">Divendres</label>
+                    <input type="radio" name="dia" id="dissabte" value="dissabte">
+                    <label for="dissabte">Dissabte</label>
+                    <input type="radio" name="dia" id="ambdos" value="ambdos">
+                    <label for="ambdos">Ambdós dies</label>
+                </p>
+                <p>
+                    <label for="necessitats">Al·lèrgies o necessitats especials:</label><br>
+                    <textarea name="necessitats" id="necessitats" rows="4" cols="40"></textarea>
+                </p>
+                <p>
+                    <input type="checkbox" name="condicions" id="condicions" required>
+                    <label for="condicions">Accepto les condicions d'ús</label>
+                </p>
+                <input type="submit" value="Enviar">
+            </form>
+        </section>
+    </main>
+
+    <footer style="background-color:#1f3a5f; color:white; padding:10px; text-align:center;">
+        <p>Contacte: <a href="mailto:info@autoshow.example" style="color:white;">info@autoshow.example</a></p>
+    </footer>
+</body>
+</html>
